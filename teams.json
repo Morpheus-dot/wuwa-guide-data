@@ -53,7 +53,8 @@
         }
       ],
       "notes": "Mortefi aporta daño coordinado y amplificación de Heavy Attack para la ventana de Resonance Liberation de Jiyan.",
-      "replacementPenalty": "Sin Mortefi baja la amplificación directa de Heavy Attack; sin Shorekeeper se pierde bono crítico."
+      "replacementPenalty": "Sin Mortefi baja la amplificación directa de Heavy Attack; sin Shorekeeper se pierde bono crítico.",
+      "tier": "T1.5"
     },
     {
       "id": "encore-basic-fusion",
@@ -97,7 +98,8 @@
         }
       ],
       "notes": "Sanhua carga Concerto muy rápido y amplifica Basic Attack durante la ventana de Resonance Liberation de Encore.",
-      "replacementPenalty": "Cambiar a Sanhua por otro Sub-DPS alarga la rotación o reduce el bono a Basic Attack."
+      "replacementPenalty": "Cambiar a Sanhua por otro Sub-DPS alarga la rotación o reduce el bono a Basic Attack.",
+      "tier": "T1.5"
     },
     {
       "id": "calcharo-liberation-electro",
@@ -140,7 +142,8 @@
         }
       ],
       "notes": "Yinlin potencia Electro y Resonance Liberation con daño coordinado fuera de campo.",
-      "replacementPenalty": "Sin Yinlin se pierde el doble bono elemental y de Liberation."
+      "replacementPenalty": "Sin Yinlin se pierde el doble bono elemental y de Liberation.",
+      "tier": "T2"
     },
     {
       "id": "lingyang-basic-glacio",
@@ -181,7 +184,8 @@
         }
       ],
       "notes": "Zhezhi o Sanhua sostienen la ventana aérea de Lingyang con rotaciones cortas.",
-      "replacementPenalty": "Sanhua es la alternativa F2P más rápida si Zhezhi está ocupada en otro equipo."
+      "replacementPenalty": "Sanhua es la alternativa F2P más rápida si Zhezhi está ocupada en otro equipo.",
+      "tier": "T3"
     },
     {
       "id": "rover-havoc-f2p",
@@ -225,7 +229,8 @@
         }
       ],
       "notes": "Equipo F2P sólido para segundo piso de Tower of Adversity; Sanhua acelera Concerto y potencia Basic Attack.",
-      "replacementPenalty": "Con Danjin gana amplificación Havoc, pero exige jugar más cerca del riesgo."
+      "replacementPenalty": "Con Danjin gana amplificación Havoc, pero exige jugar más cerca del riesgo.",
+      "tier": "T2"
     },
     {
       "id": "chixia-fusion-f2p",
@@ -267,7 +272,8 @@
         }
       ],
       "notes": "Alternativa económica de un solo objetivo apoyada en daño de Resonance Skill y Liberation.",
-      "replacementPenalty": "Sin Changli cae el techo de daño de equipo."
+      "replacementPenalty": "Sin Changli cae el techo de daño de equipo.",
+      "tier": "T3"
     },
     {
       "id": "jinhsi-skill-spectro",
@@ -311,7 +317,8 @@
         }
       ],
       "notes": "El daño coordinado de otro elemento carga rápidamente el medidor de Incandescence de Jinhsi.",
-      "replacementPenalty": "Yuanwu funciona con inversión mínima, pero aporta mucho menos daño personal que Zhezhi."
+      "replacementPenalty": "Yuanwu funciona con inversión mínima, pero aporta mucho menos daño personal que Zhezhi.",
+      "tier": "T1"
     },
     {
       "id": "changli-quickswap-fusion",
@@ -355,7 +362,8 @@
         }
       ],
       "notes": "Rotación de intercambio rápido cancelando animaciones largas de Skill y Forte.",
-      "replacementPenalty": "Sin Brant se pierde sustain integrado en el propio dúo Fusion."
+      "replacementPenalty": "Sin Brant se pierde sustain integrado en el propio dúo Fusion.",
+      "tier": "T1"
     },
     {
       "id": "xiangli-yao-liberation-electro",
@@ -399,7 +407,8 @@
         }
       ],
       "notes": "Yinlin potencia directamente Electro y Resonance Liberation durante la ventana mejorada de Xiangli Yao.",
-      "replacementPenalty": "Con Changli pasa a estilo quick-swap con mayor exigencia mecánica."
+      "replacementPenalty": "Con Changli pasa a estilo quick-swap con mayor exigencia mecánica.",
+      "tier": "T1.5"
     },
     {
       "id": "camellya-basic-havoc",
@@ -442,7 +451,8 @@
         }
       ],
       "notes": "Roccia agrupa oleadas y amplifica Havoc y Basic Attack; Sanhua cubre casi el mismo rol en rotación rápida.",
-      "replacementPenalty": "Sanhua pierde agrupación en Whimpering Wastes frente a Roccia, pero mantiene excelente ritmo."
+      "replacementPenalty": "Sanhua pierde agrupación en Whimpering Wastes frente a Roccia, pero mantiene excelente ritmo.",
+      "tier": "T1"
     },
     {
       "id": "carlotta-skill-glacio",
@@ -486,7 +496,8 @@
         }
       ],
       "notes": "Zhezhi amplifica Glacio y Resonance Skill además de regenerar energía para la Liberation de Carlotta.",
-      "replacementPenalty": "Lumi o Taoqi cubren el bono a Skill, pero con rotación más lenta."
+      "replacementPenalty": "Lumi o Taoqi cubren el bono a Skill, pero con rotación más lenta.",
+      "tier": "T0.5"
     },
     {
       "id": "phoebe-frazzle-spectro",
@@ -528,7 +539,8 @@
         }
       ],
       "notes": "Rover (Spectro) mantiene cargas de Spectro Frazzle activas para habilitar el multiplicador de Phoebe.",
-      "replacementPenalty": "Sin aplicador constante de Spectro Frazzle cae drásticamente el daño de Phoebe."
+      "replacementPenalty": "Sin aplicador constante de Spectro Frazzle cae drásticamente el daño de Phoebe.",
+      "tier": "T1"
     },
     {
       "id": "zani-frazzle-spectro",
@@ -570,7 +582,8 @@
         }
       ],
       "notes": "Phoebe en modo soporte multiplica la generación y amplificación de Spectro Frazzle para Zani.",
-      "replacementPenalty": "Rover (Spectro) es el reemplazo gratuito funcional si no tienes a Phoebe."
+      "replacementPenalty": "Rover (Spectro) es el reemplazo gratuito funcional si no tienes a Phoebe.",
+      "tier": "T0.5"
     },
     {
       "id": "cartethyia-aero",
@@ -614,7 +627,8 @@
         }
       ],
       "notes": "Rover (Aero) con Pacto de Sangre (Bloodpact's Pledge) cura y amplifica el daño Aero del equipo.",
-      "replacementPenalty": "Sin Ciaccona disminuye la consistencia de aplicación Aero fuera de campo."
+      "replacementPenalty": "Sin Ciaccona disminuye la consistencia de aplicación Aero fuera de campo.",
+      "tier": "T0"
     },
     {
       "id": "mono-fusion-lupa",
@@ -659,7 +673,8 @@
         }
       ],
       "notes": "Lupa premia equipos completos de Fusion mientras Brant aporta curación, escudo y daño secundario.",
-      "replacementPenalty": "Sacar piezas Fusion reduce los bonos elementales de equipo de Lupa."
+      "replacementPenalty": "Sacar piezas Fusion reduce los bonos elementales de equipo de Lupa.",
+      "tier": "T0.5"
     },
     {
       "id": "phrolova-havoc-echo",
@@ -702,7 +717,8 @@
         }
       ],
       "notes": "Cantarella combina curación, daño Havoc y activaciones que alimentan el kit de Phrolova.",
-      "replacementPenalty": "Sin Cantarella se pierde sinergia directa entre curación y daño Havoc."
+      "replacementPenalty": "Sin Cantarella se pierde sinergia directa entre curación y daño Havoc.",
+      "tier": "T0.5"
     },
     {
       "id": "augusta-electro",
@@ -745,7 +761,8 @@
         }
       ],
       "notes": "Iuno aporta daño secundario, curación y buffs que encajan en la rotación de Augusta.",
-      "replacementPenalty": "Sin Iuno conviene asegurar un healer puro en el tercer slot."
+      "replacementPenalty": "Sin Iuno conviene asegurar un healer puro en el tercer slot.",
+      "tier": "T0.5"
     },
     {
       "id": "galbrena-fusion",
@@ -789,7 +806,8 @@
         }
       ],
       "notes": "Núcleo ofensivo Fusion apoyado en buffs de Lupa y sustain de Brant o Mornye.",
-      "replacementPenalty": "Con Mortefi pasa a una versión más económica de un solo objetivo."
+      "replacementPenalty": "Con Mortefi pasa a una versión más económica de un solo objetivo.",
+      "tier": "T0.5"
     },
     {
       "id": "aemeath-fusion-tune",
@@ -833,7 +851,8 @@
         }
       ],
       "notes": "Mornye (260% Energy Regen) maximiza los buffs de equipo junto a la sinergia de la serie 3.x.",
-      "replacementPenalty": "Si Mornye está fijada con Lucy y Rebecca, Verina o Shorekeeper cubren el slot."
+      "replacementPenalty": "Si Mornye está fijada con Lucy y Rebecca, Verina o Shorekeeper cubren el slot.",
+      "tier": "T0"
     },
     {
       "id": "luuk-herssen-spectro",
@@ -875,7 +894,8 @@
         }
       ],
       "notes": "Lynae potencia la rotación Spectro mientras Mornye aporta buffs con alto Energy Regen.",
-      "replacementPenalty": "Sin Lynae, Sanhua ofrece una transición rápida de Concerto."
+      "replacementPenalty": "Sin Lynae, Sanhua ofrece una transición rápida de Concerto.",
+      "tier": "T0.5"
     },
     {
       "id": "sigrika-aero",
@@ -919,7 +939,8 @@
         }
       ],
       "notes": "Aprovecha buffers Aero y el soporte de Rover (Aero) con Pacto de Sangre.",
-      "replacementPenalty": "Sin Qiuyuan, Iuno cubre daño secundario y apoyo de supervivencia."
+      "replacementPenalty": "Sin Qiuyuan, Iuno cubre daño secundario y apoyo de supervivencia.",
+      "tier": "T0.5"
     },
     {
       "id": "hiyuki-glacio",
@@ -963,7 +984,8 @@
         }
       ],
       "notes": "Núcleo Glacio de la serie 3.x con Lucilla como Sub-DPS y Suisui como sustain.",
-      "replacementPenalty": "Sanhua y Verina son el reemplazo directo si faltan piezas limitadas Glacio."
+      "replacementPenalty": "Sanhua y Verina son el reemplazo directo si faltan piezas limitadas Glacio.",
+      "tier": "T0.5"
     },
     {
       "id": "lucy-heavy-hack",
@@ -1006,7 +1028,8 @@
         }
       ],
       "notes": "Rebecca amplifica Heavy Attack y Hack para Lucy; sumar a Mornye (260% Energy Regen) cierra el núcleo y libera a Verina para el segundo equipo.",
-      "replacementPenalty": "Sin Mornye, Verina ocupa el tercer slot y obliga a usar a Baizhi o Buling en el segundo equipo."
+      "replacementPenalty": "Sin Mornye, Verina ocupa el tercer slot y obliga a usar a Baizhi o Buling en el segundo equipo.",
+      "tier": "T0"
     },
     {
       "id": "yangyang-xuanling-havoc",
@@ -1050,7 +1073,8 @@
         }
       ],
       "notes": "DPS Havoc principal de la etapa 3.5–3.8 acompañada de Sub-DPS Havoc y sustain de equipo.",
-      "replacementPenalty": "Danjin sirve como alternativa accesible si no hay Sub-DPS Havoc limitado."
+      "replacementPenalty": "Danjin sirve como alternativa accesible si no hay Sub-DPS Havoc limitado.",
+      "tier": "T0"
     },
     {
       "id": "qingxiao-aero",
@@ -1094,7 +1118,8 @@
         }
       ],
       "notes": "Combina buffers Aero con Rover (Aero) equipado con Pacto de Sangre.",
-      "replacementPenalty": "Aalto es la opción económica si faltan Sub-DPS Aero de 5★."
+      "replacementPenalty": "Aalto es la opción económica si faltan Sub-DPS Aero de 5★.",
+      "tier": "T0.5"
     },
     {
       "id": "jingran-fusion",
@@ -1137,7 +1162,8 @@
         }
       ],
       "notes": "Denia y Mornye sostienen la rotación Fusion con buffs de equipo.",
-      "replacementPenalty": "Mortefi y Verina permiten armar una versión funcional de transición."
+      "replacementPenalty": "Mortefi y Verina permiten armar una versión funcional de transición.",
+      "tier": "T0.5"
     },
     {
       "id": "hsin-electro-mengzhou",
@@ -1181,7 +1207,16 @@
         }
       ],
       "notes": "Dúo Electro de Mengzhou (Hsin + Suoming) cerrado con sustain universal.",
-      "replacementPenalty": "Rover (Electro) o Yinlin reemplazan a Suoming si no está en la cuenta."
+      "replacementPenalty": "Rover (Electro) o Yinlin reemplazan a Suoming si no está en la cuenta.",
+      "tier": "T0"
     }
-  ]
+  ],
+  "tierMultipliers": {
+    "T0": 1.25,
+    "T0.5": 1.15,
+    "T1": 1.0,
+    "T1.5": 0.88,
+    "T2": 0.75,
+    "T3": 0.62
+  }
 }
