@@ -1,0 +1,2246 @@
+{
+  "version": 1,
+  "asOf": "2026-12-14",
+  "gameVersion": "3.8",
+  "count": 121,
+  "weapons": [
+    {
+      "id": "emerald-of-genesis",
+      "name": "Emerald of Genesis",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Estándar",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": "24.3%"
+      },
+      "tags": [
+        "crit-rate",
+        "energy-regen",
+        "atk-buff",
+        "dps",
+        "generalist"
+      ],
+      "passive": "Aumenta Energy Regen y acumula ATK al lanzar Resonance Skill (R1)."
+    },
+    {
+      "id": "laser-shearer",
+      "name": "Laser Shearer",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Estándar (Synth Armament)",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "resonance-skill",
+        "sub-dps"
+      ],
+      "passive": "Enfocado en Energy Regen y daño condicional de Resonance Skill (R1)."
+    },
+    {
+      "id": "bloodpacts-pledge",
+      "name": "Bloodpact's Pledge (Pacto de Sangre)",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Historia / Evento",
+      "signatureFor": "rover-aero",
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": "38.8%"
+      },
+      "tags": [
+        "energy-regen",
+        "heal",
+        "aero-amp",
+        "support",
+        "sub-dps"
+      ],
+      "passive": "Sube el daño de Resonance Skill tras curar y amplifica daño Aero de aliados cercanos cuando Rover (Aero) usa Unbound Flow."
+    },
+    {
+      "id": "blazing-brilliance",
+      "name": "Blazing Brilliance",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "changli",
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Crit DMG",
+        "value": null
+      },
+      "tags": [
+        "crit-dmg",
+        "resonance-skill",
+        "atk-buff",
+        "dps"
+      ],
+      "passive": "ATK +12%; acumula cargas de Searing Feather al infligir daño (cada 0.5 s) y 5 cargas al lanzar Resonance Skill (R1)."
+    },
+    {
+      "id": "red-spring",
+      "name": "Red Spring",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "camellya",
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "crit-rate",
+        "basic-attack",
+        "dps",
+        "generalist"
+      ],
+      "passive": "Espada DPS orientada a Basic Attack y daño sostenido en campo."
+    },
+    {
+      "id": "unflickering-valor",
+      "name": "Unflickering Valor",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "brant",
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "support",
+        "sub-dps"
+      ],
+      "passive": "Firma de Brant orientada a rotaciones con alto Energy Regen."
+    },
+    {
+      "id": "defiers-thorn",
+      "name": "Defier's Thorn",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "cartethyia",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "aero"
+      ],
+      "passive": "Arma insignia de Cartethyia."
+    },
+    {
+      "id": "emerald-sentence",
+      "name": "Emerald Sentence",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "qiuyuan",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "sub-dps",
+        "dps",
+        "aero"
+      ],
+      "passive": "Arma insignia de Qiuyuan."
+    },
+    {
+      "id": "everbright-polestar",
+      "name": "Everbright Polestar",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "aemeath",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "fusion"
+      ],
+      "passive": "Arma insignia de Aemeath."
+    },
+    {
+      "id": "frostburn",
+      "name": "Frostburn",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "hiyuki",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "glacio"
+      ],
+      "passive": "Arma insignia de Hiyuki."
+    },
+    {
+      "id": "glint-of-clouds",
+      "name": "Glint of Clouds",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "qingxiao",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "aero"
+      ],
+      "passive": "Arma insignia de Qingxiao."
+    },
+    {
+      "id": "suoming-signature",
+      "name": "Suoming Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "suoming",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "electro",
+        "sub-dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Suoming, v3.7)."
+    },
+    {
+      "id": "yangyang-xuanling-signature",
+      "name": "Yangyang: Xuanling Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Sword",
+      "availability": "Limitado",
+      "signatureFor": "yangyang-xuanling",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "havoc",
+        "dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Yangyang: Xuanling, v3.5)."
+    },
+    {
+      "id": "feather-edge",
+      "name": "Feather Edge",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Permanente / Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps",
+        "f2p"
+      ],
+      "passive": "Alternativa 4★ destacada para espadachines DPS y Sub-DPS."
+    },
+    {
+      "id": "lumingloss",
+      "name": "Lumingloss",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Pase de Batalla",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "basic-attack"
+      ],
+      "passive": "Espada 4★ sólida para DPS que encadenan Basic Attacks."
+    },
+    {
+      "id": "lunar-cutter",
+      "name": "Lunar Cutter",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Alternativa 4★ de transición para espadachines ofensivos."
+    },
+    {
+      "id": "commando-of-conviction",
+      "name": "Commando of Conviction",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "sub-dps",
+        "atk-buff"
+      ],
+      "passive": "Otorga bono temporal de ATK tras entrar con Intro Skill."
+    },
+    {
+      "id": "overture",
+      "name": "Overture",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "concerto",
+        "support",
+        "sub-dps"
+      ],
+      "passive": "Restaura Concerto Energy al lanzar Resonance Skill (enfriamiento de 20 s)."
+    },
+    {
+      "id": "sword-18",
+      "name": "Sword#18",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "f2p",
+        "dps"
+      ],
+      "passive": "Espada 4★ fabricable de transición."
+    },
+    {
+      "id": "somnoire-anchor",
+      "name": "Somnoire Anchor",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "crit-rate",
+        "f2p"
+      ],
+      "passive": "Espada 4★ de evento orientada a daño sostenido."
+    },
+    {
+      "id": "fables-of-wisdom",
+      "name": "Fables of Wisdom",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "f2p",
+        "sub-dps"
+      ],
+      "passive": "Espada 4★ fabricable de Rinascita."
+    },
+    {
+      "id": "sword-of-night",
+      "name": "Sword of Night",
+      "rarity": 3,
+      "type": "Sword",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "sword-of-voyager",
+      "name": "Sword of Voyager",
+      "rarity": 3,
+      "type": "Sword",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "guardian-sword",
+      "name": "Guardian Sword",
+      "rarity": 3,
+      "type": "Sword",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "HP%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "originite-type-ii",
+      "name": "Originite: Type II",
+      "rarity": 3,
+      "type": "Sword",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "tyro-sword",
+      "name": "Tyro Sword",
+      "rarity": 2,
+      "type": "Sword",
+      "availability": "Inicial / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 2★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "training-sword",
+      "name": "Training Sword",
+      "rarity": 1,
+      "type": "Sword",
+      "availability": "Inicial",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 1★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "lustrous-razor",
+      "name": "Lustrous Razor",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Estándar",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "ATK%",
+        "value": "36.4%"
+      },
+      "tags": [
+        "atk-buff",
+        "energy-regen",
+        "resonance-liberation",
+        "dps"
+      ],
+      "passive": "Energy Regen +12.8%; lanzar Resonance Skill sube Resonance Liberation DMG en 7%, acumulable hasta 3 veces (R1)."
+    },
+    {
+      "id": "radiance-cleaver",
+      "name": "Radiance Cleaver",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Estándar (Synth Armament)",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Crit DMG",
+        "value": null
+      },
+      "tags": [
+        "crit-dmg",
+        "tune-rupture",
+        "dps"
+      ],
+      "passive": "ATK +12%; aprovecha estados de Tune Rupture / Tune Strain: Interfered (R1)."
+    },
+    {
+      "id": "starfield-calibrator",
+      "name": "Starfield Calibrator",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Limitado",
+      "signatureFor": "mornye",
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": "77%"
+      },
+      "tags": [
+        "energy-regen",
+        "support",
+        "buffer"
+      ],
+      "passive": "Arma insignia de Mornye; facilita alcanzar el umbral de 260% de Energy Regen."
+    },
+    {
+      "id": "ages-of-harvest",
+      "name": "Ages of Harvest",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Limitado",
+      "signatureFor": "jinhsi",
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "crit-rate",
+        "resonance-skill",
+        "dps",
+        "generalist"
+      ],
+      "passive": "Mandoble 5★ muy versátil orientado a Resonance Skill y daño elemental."
+    },
+    {
+      "id": "verdant-summit",
+      "name": "Verdant Summit",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Limitado",
+      "signatureFor": "jiyan",
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Crit DMG",
+        "value": null
+      },
+      "tags": [
+        "crit-dmg",
+        "heavy-attack",
+        "dps"
+      ],
+      "passive": "Bono elemental y gran amplificación de Heavy Attack."
+    },
+    {
+      "id": "wildfire-mark",
+      "name": "Wildfire Mark",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Limitado",
+      "signatureFor": "lupa",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fusion",
+        "sub-dps",
+        "dps"
+      ],
+      "passive": "Arma insignia de Lupa."
+    },
+    {
+      "id": "thunderflare-dominion",
+      "name": "Thunderflare Dominion",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Limitado",
+      "signatureFor": "augusta",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "electro",
+        "dps"
+      ],
+      "passive": "Arma insignia de Augusta."
+    },
+    {
+      "id": "kumokiri",
+      "name": "Kumokiri",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Limitado",
+      "signatureFor": "chisa",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "havoc",
+        "support",
+        "debuffer"
+      ],
+      "passive": "Arma insignia de Chisa."
+    },
+    {
+      "id": "jingran-signature",
+      "name": "Jingran Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Broadblade",
+      "availability": "Limitado",
+      "signatureFor": "jingran",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fusion",
+        "dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Jingran, v3.6)."
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": 338,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": "51.8%"
+      },
+      "tags": [
+        "energy-regen",
+        "concerto",
+        "support"
+      ],
+      "passive": "Restaura 8 de Concerto Energy en R1 (hasta 16 en R5) al lanzar Resonance Skill cada 20 s; mejor 4★ para Mornye."
+    },
+    {
+      "id": "broadblade-41",
+      "name": "Broadblade#41",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": "32.3%"
+      },
+      "tags": [
+        "energy-regen",
+        "f2p",
+        "support"
+      ],
+      "passive": "Alternativa gratuita con Energy Regen para soportes de mandoble como Mornye."
+    },
+    {
+      "id": "aureate-zenith",
+      "name": "Aureate Zenith",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Pase de Batalla / Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps"
+      ],
+      "passive": "Principal opción 4★ ofensiva para usuarios de Broadblade."
+    },
+    {
+      "id": "autumntrace",
+      "name": "Autumntrace",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Pase de Batalla",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "crit-rate",
+        "atk-buff",
+        "dps"
+      ],
+      "passive": "Acumula ATK al infligir Basic o Heavy Attack."
+    },
+    {
+      "id": "dauntless-evernight",
+      "name": "Dauntless Evernight",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "DEF%",
+        "value": null
+      },
+      "tags": [
+        "def",
+        "support",
+        "shielder"
+      ],
+      "passive": "Escala con DEF y ATK tras lanzar Intro Skill (útil en Taoqi)."
+    },
+    {
+      "id": "helios-cleaver",
+      "name": "Helios Cleaver",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "atk-buff"
+      ],
+      "passive": "Mandoble 4★ ofensivo de transición."
+    },
+    {
+      "id": "waning-redshift",
+      "name": "Waning Redshift",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "resonance-skill"
+      ],
+      "passive": "Mandoble 4★ enfocado en daño de Resonance Skill."
+    },
+    {
+      "id": "meditations-on-mercy",
+      "name": "Meditations on Mercy",
+      "rarity": 4,
+      "type": "Broadblade",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "f2p",
+        "dps"
+      ],
+      "passive": "Mandoble 4★ fabricable de Rinascita."
+    },
+    {
+      "id": "broadblade-of-night",
+      "name": "Broadblade of Night",
+      "rarity": 3,
+      "type": "Broadblade",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "broadblade-of-voyager",
+      "name": "Broadblade of Voyager",
+      "rarity": 3,
+      "type": "Broadblade",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "guardian-broadblade",
+      "name": "Guardian Broadblade",
+      "rarity": 3,
+      "type": "Broadblade",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "originite-type-i",
+      "name": "Originite: Type I",
+      "rarity": 3,
+      "type": "Broadblade",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "DEF%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "beguiling-melody",
+      "name": "Beguiling Melody",
+      "rarity": 3,
+      "type": "Broadblade",
+      "availability": "Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ de exploración; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "tyro-broadblade",
+      "name": "Tyro Broadblade",
+      "rarity": 2,
+      "type": "Broadblade",
+      "availability": "Inicial / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 2★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "training-broadblade",
+      "name": "Training Broadblade",
+      "rarity": 1,
+      "type": "Broadblade",
+      "availability": "Inicial",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 1★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "spectral-trigger",
+      "name": "Spectral Trigger",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Colaboración (Cyberpunk: Edgerunners)",
+      "signatureFor": "lucy",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "spectro",
+        "heavy-attack",
+        "hack",
+        "dps"
+      ],
+      "passive": "Arma insignia de Lucy (equipada en R1 en tu cuenta)."
+    },
+    {
+      "id": "skull-thrasher",
+      "name": "Skull Thrasher",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Colaboración (Cyberpunk: Edgerunners)",
+      "signatureFor": "rebecca",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "electro",
+        "heavy-attack",
+        "sub-dps",
+        "dps"
+      ],
+      "passive": "Arma insignia de Rebecca (equipada en R1 en tu cuenta)."
+    },
+    {
+      "id": "static-mist",
+      "name": "Static Mist",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Estándar",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "crit-rate",
+        "energy-regen",
+        "atk-buff",
+        "sub-dps"
+      ],
+      "passive": "Aporta Crit Rate, Energy Regen y aumenta el ATK del siguiente Resonador al usar Outro Skill (14 s)."
+    },
+    {
+      "id": "phasic-homogenizer",
+      "name": "Phasic Homogenizer",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Estándar (Synth Armament)",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "tune-break",
+        "dps",
+        "generalist"
+      ],
+      "passive": "Otorga bono directo de daño elemental al portador al activar Tune Break (14 s)."
+    },
+    {
+      "id": "the-last-dance",
+      "name": "The Last Dance",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Limitado",
+      "signatureFor": "carlotta",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "glacio",
+        "resonance-skill",
+        "dps"
+      ],
+      "passive": "ATK +12%; cada Intro Skill o Resonance Liberation aumenta Resonance Skill DMG en 48% por 5 s (R1)."
+    },
+    {
+      "id": "woodland-aria",
+      "name": "Woodland Aria",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Limitado",
+      "signatureFor": "ciaccona",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "aero",
+        "sub-dps",
+        "buffer"
+      ],
+      "passive": "Arma insignia de Ciaccona."
+    },
+    {
+      "id": "galbrena-signature",
+      "name": "Galbrena Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Limitado",
+      "signatureFor": "galbrena",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fusion",
+        "dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Galbrena, v2.7)."
+    },
+    {
+      "id": "lynae-signature",
+      "name": "Lynae Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Limitado",
+      "signatureFor": "lynae",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "spectro",
+        "sub-dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Lynae, v3.0)."
+    },
+    {
+      "id": "lily-signature",
+      "name": "Lily Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Pistols",
+      "availability": "Limitado",
+      "signatureFor": "lily",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "spectro",
+        "sub-dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Lily, v3.8)."
+    },
+    {
+      "id": "solar-flame",
+      "name": "Solar Flame",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Permanente / Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Principal opción 4★ ofensiva para usuarios de Pistols."
+    },
+    {
+      "id": "relativistic-jet",
+      "name": "Relativistic Jet",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Evento / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Alternativa 4★ sólida para pistoleros."
+    },
+    {
+      "id": "cadenza",
+      "name": "Cadenza",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": 338,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "concerto",
+        "sub-dps",
+        "support"
+      ],
+      "passive": "Restaura Concerto Energy al lanzar Resonance Skill (enfriamiento de 20 s); muy útil en Mortefi."
+    },
+    {
+      "id": "novaburst",
+      "name": "Novaburst",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "atk-buff"
+      ],
+      "passive": "Pistolas 4★ ofensivas de transición."
+    },
+    {
+      "id": "undying-flame",
+      "name": "Undying Flame",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "resonance-skill"
+      ],
+      "passive": "Pistolas 4★ enfocadas en daño de Resonance Skill tras Intro Skill."
+    },
+    {
+      "id": "thunderbolt",
+      "name": "Thunderbolt",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Pase de Batalla",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "resonance-skill"
+      ],
+      "passive": "Pistolas 4★ del pase de batalla."
+    },
+    {
+      "id": "pistols-26",
+      "name": "Pistols#26",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "f2p",
+        "dps"
+      ],
+      "passive": "Pistolas 4★ fabricables de transición."
+    },
+    {
+      "id": "romance-in-farewell",
+      "name": "Romance in Farewell",
+      "rarity": 4,
+      "type": "Pistols",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "f2p",
+        "dps"
+      ],
+      "passive": "Pistolas 4★ fabricables de Rinascita."
+    },
+    {
+      "id": "pistols-of-night",
+      "name": "Pistols of Night",
+      "rarity": 3,
+      "type": "Pistols",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "pistols-of-voyager",
+      "name": "Pistols of Voyager",
+      "rarity": 3,
+      "type": "Pistols",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "guardian-pistols",
+      "name": "Guardian Pistols",
+      "rarity": 3,
+      "type": "Pistols",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "originite-type-iii",
+      "name": "Originite: Type III",
+      "rarity": 3,
+      "type": "Pistols",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "tyro-pistols",
+      "name": "Tyro Pistols",
+      "rarity": 2,
+      "type": "Pistols",
+      "availability": "Inicial / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 2★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "training-pistols",
+      "name": "Training Pistols",
+      "rarity": 1,
+      "type": "Pistols",
+      "availability": "Inicial",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 1★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "cosmic-ripples",
+      "name": "Cosmic Ripples",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Estándar",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "basic-attack",
+        "dps"
+      ],
+      "passive": "Aumenta Energy Regen y acumula bono de Basic Attack DMG; opción estándar directa para Encore."
+    },
+    {
+      "id": "boson-astrolabe",
+      "name": "Boson Astrolabe",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Estándar (Synth Armament)",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "basic-attack",
+        "tune-break"
+      ],
+      "passive": "ATK +12%; cuando un aliado usa Tune Break, otorga +12% ATK y +12% Basic Attack DMG por 14 s (R1)."
+    },
+    {
+      "id": "stringmaster",
+      "name": "Stringmaster",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "yinlin",
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "crit-rate",
+        "resonance-skill",
+        "atk-buff",
+        "dps",
+        "sub-dps",
+        "generalist"
+      ],
+      "passive": "DMG Bonus +12%; al infligir daño de Resonance Skill sube ATK en 12% (hasta 2 cargas) (R1)."
+    },
+    {
+      "id": "stellar-symphony",
+      "name": "Stellar Symphony",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "shorekeeper",
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "concerto",
+        "hp",
+        "healer",
+        "support"
+      ],
+      "passive": "Max HP +12%; lanzar Resonance Liberation restaura 8 de Concerto Energy cada 20 s (R1)."
+    },
+    {
+      "id": "rime-draped-sprouts",
+      "name": "Rime-Draped Sprouts",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "zhezhi",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "glacio",
+        "basic-attack",
+        "sub-dps"
+      ],
+      "passive": "Arma insignia de Zhezhi."
+    },
+    {
+      "id": "whispers-of-sirens",
+      "name": "Whispers of Sirens",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "cantarella",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "havoc",
+        "basic-attack",
+        "sub-dps",
+        "dps"
+      ],
+      "passive": "Arma insignia de Cantarella."
+    },
+    {
+      "id": "lethean-elegy",
+      "name": "Lethean Elegy",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "phrolova",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "havoc",
+        "echo-skill",
+        "resonance-skill",
+        "dps"
+      ],
+      "passive": "ATK +12%; tras infligir Echo Skill DMG gana +32% Resonance Skill DMG, +32% Echo Skill Amp e ignora 8% DEF por 12 s (R1)."
+    },
+    {
+      "id": "luminous-hymn",
+      "name": "Luminous Hymn",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "phoebe",
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "spectro",
+        "spectro-frazzle",
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Arma insignia de Phoebe."
+    },
+    {
+      "id": "denia-signature",
+      "name": "Denia Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "denia",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fusion",
+        "sub-dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Denia, v3.3)."
+    },
+    {
+      "id": "lucilla-signature",
+      "name": "Lucilla Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "lucilla",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "glacio",
+        "sub-dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Lucilla, v3.4)."
+    },
+    {
+      "id": "suisui-signature",
+      "name": "Suisui Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "suisui",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "glacio",
+        "support",
+        "healer",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Suisui, v3.5)."
+    },
+    {
+      "id": "hsin-signature",
+      "name": "Hsin Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Rectifier",
+      "availability": "Limitado",
+      "signatureFor": "hsin",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "electro",
+        "dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Hsin, v3.7)."
+    },
+    {
+      "id": "variation",
+      "name": "Variation",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": 338,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "concerto",
+        "healer",
+        "support"
+      ],
+      "passive": "Al lanzar Resonance Skill restaura 8 de Concerto Energy en R1 cada 20 s; mejor 4★ para Verina, Baizhi, Buling y Shorekeeper."
+    },
+    {
+      "id": "call-of-the-abyss",
+      "name": "Call of the Abyss",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "healer",
+        "f2p",
+        "support"
+      ],
+      "passive": "Alternativa gratuita con Energy Regen y bono de curación."
+    },
+    {
+      "id": "augment",
+      "name": "Augment",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Pase de Batalla",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "crit-rate",
+        "atk-buff",
+        "dps"
+      ],
+      "passive": "Rectifier 4★ ofensivo para DPS como Encore."
+    },
+    {
+      "id": "jinzhou-keeper",
+      "name": "Jinzhou Keeper",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Rectifier 4★ ofensivo de transición."
+    },
+    {
+      "id": "comet-flare",
+      "name": "Comet Flare",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "HP%",
+        "value": null
+      },
+      "tags": [
+        "healer",
+        "support",
+        "hp"
+      ],
+      "passive": "Rectifier 4★ de transición para healers que escalan con HP."
+    },
+    {
+      "id": "rectifier-25",
+      "name": "Rectifier#25",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "f2p",
+        "support"
+      ],
+      "passive": "Rectifier 4★ fabricable con Energy Regen."
+    },
+    {
+      "id": "oceans-gift",
+      "name": "Ocean's Gift",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "spectro",
+        "spectro-frazzle",
+        "f2p",
+        "dps"
+      ],
+      "passive": "Rectifier 4★ de evento orientado a Spectro Frazzle."
+    },
+    {
+      "id": "waltz-in-masquerade",
+      "name": "Waltz in Masquerade",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "f2p",
+        "dps"
+      ],
+      "passive": "Rectifier 4★ fabricable de Rinascita."
+    },
+    {
+      "id": "rectifier-of-night",
+      "name": "Rectifier of Night",
+      "rarity": 3,
+      "type": "Rectifier",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "rectifier-of-voyager",
+      "name": "Rectifier of Voyager",
+      "rarity": 3,
+      "type": "Rectifier",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "guardian-rectifier",
+      "name": "Guardian Rectifier",
+      "rarity": 3,
+      "type": "Rectifier",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "originite-type-v",
+      "name": "Originite: Type V",
+      "rarity": 3,
+      "type": "Rectifier",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "tyro-rectifier",
+      "name": "Tyro Rectifier",
+      "rarity": 2,
+      "type": "Rectifier",
+      "availability": "Inicial / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 2★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "training-rectifier",
+      "name": "Training Rectifier",
+      "rarity": 1,
+      "type": "Rectifier",
+      "availability": "Inicial",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 1★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "abyss-surges",
+      "name": "Abyss Surges",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Estándar",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "basic-attack",
+        "resonance-skill",
+        "dps"
+      ],
+      "passive": "Alterna bonos entre Basic Attack y Resonance Skill."
+    },
+    {
+      "id": "pulsation-bracer",
+      "name": "Pulsation Bracer",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Estándar (Synth Armament)",
+      "signatureFor": null,
+      "baseAtk90": 587,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "tune-rupture",
+        "basic-attack",
+        "dps"
+      ],
+      "passive": "ATK +12%; dañar objetivos bajo Tune Strain: Interfered otorga +6% Basic Attack DMG por 3 s, hasta 4 cargas (R1)."
+    },
+    {
+      "id": "veritys-handle",
+      "name": "Verity's Handle",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Limitado",
+      "signatureFor": "xiangli-yao",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "resonance-liberation",
+        "dps",
+        "generalist"
+      ],
+      "passive": "ATK +12%; Intro Skill o Resonance Liberation aumenta Resonance Liberation DMG en 20% por 15 s (R1)."
+    },
+    {
+      "id": "blazing-justice",
+      "name": "Blazing Justice",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Limitado",
+      "signatureFor": "zani",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "spectro",
+        "spectro-frazzle",
+        "def-ignore",
+        "dps"
+      ],
+      "passive": "ATK +12%; Basic Attack ignora 8% DEF y amplifica daño de Spectro Frazzle en 50% por 6 s (R1)."
+    },
+    {
+      "id": "moongazers-sigil",
+      "name": "Moongazer's Sigil",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Limitado",
+      "signatureFor": "iuno",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "aero",
+        "sub-dps",
+        "healer"
+      ],
+      "passive": "Arma insignia de Iuno."
+    },
+    {
+      "id": "tragicomedy",
+      "name": "Tragicomedy",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Limitado",
+      "signatureFor": "roccia",
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "havoc",
+        "heavy-attack",
+        "sub-dps"
+      ],
+      "passive": "Arma insignia de Roccia."
+    },
+    {
+      "id": "luuk-herssen-signature",
+      "name": "Luuk Herssen Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Limitado",
+      "signatureFor": "luuk-herssen",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "spectro",
+        "dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Luuk Herssen, v3.1)."
+    },
+    {
+      "id": "sigrika-signature",
+      "name": "Sigrika Signature (Pendiente nombre exacto)",
+      "rarity": 5,
+      "type": "Gauntlets",
+      "availability": "Limitado",
+      "signatureFor": "sigrika",
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "aero",
+        "dps",
+        "placeholder"
+      ],
+      "passive": "Sin datos en catálogo (firma de Sigrika, v3.2)."
+    },
+    {
+      "id": "aether-strike",
+      "name": "Aether Strike",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Pase de Batalla / Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Mejor opción 4★ ofensiva para la mayoría de usuarios de Gauntlets."
+    },
+    {
+      "id": "stonard",
+      "name": "Stonard",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Pase de Batalla",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Crit Rate",
+        "value": null
+      },
+      "tags": [
+        "crit-rate",
+        "resonance-liberation",
+        "dps"
+      ],
+      "passive": "Aumenta Resonance Liberation DMG tras lanzar Resonance Skill."
+    },
+    {
+      "id": "marcato",
+      "name": "Marcato",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": 338,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "concerto",
+        "support"
+      ],
+      "passive": "Restaura Concerto Energy al lanzar Resonance Skill (enfriamiento de 20 s)."
+    },
+    {
+      "id": "amity-accord",
+      "name": "Amity Accord",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "DEF%",
+        "value": "61.56%"
+      },
+      "tags": [
+        "def",
+        "sub-dps",
+        "f2p"
+      ],
+      "passive": "Guanteletes 4★ que escalan con DEF (útil en Yuanwu)."
+    },
+    {
+      "id": "hollow-mirage",
+      "name": "Hollow Mirage",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "atk-buff"
+      ],
+      "passive": "Guanteletes 4★ ofensivos de transición."
+    },
+    {
+      "id": "gauntlets-21d",
+      "name": "Gauntlets#21D",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "energy-regen",
+        "f2p",
+        "sub-dps"
+      ],
+      "passive": "Guanteletes 4★ fabricables con Energy Regen."
+    },
+    {
+      "id": "legend-of-drunken-hero",
+      "name": "Legend of Drunken Hero",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Fabricable (F2P)",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "f2p",
+        "dps"
+      ],
+      "passive": "Guanteletes 4★ fabricables de Rinascita."
+    },
+    {
+      "id": "gauntlets-of-night",
+      "name": "Gauntlets of Night",
+      "rarity": 3,
+      "type": "Gauntlets",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "gauntlets-of-voyager",
+      "name": "Gauntlets of Voyager",
+      "rarity": 3,
+      "type": "Gauntlets",
+      "availability": "Gacha / Exploración",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "Energy Regen",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "guardian-gauntlets",
+      "name": "Guardian Gauntlets",
+      "rarity": 3,
+      "type": "Gauntlets",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "DEF%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "originite-type-iv",
+      "name": "Originite: Type IV",
+      "rarity": 3,
+      "type": "Gauntlets",
+      "availability": "Exploración / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 3★ inicial; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "tyro-gauntlets",
+      "name": "Tyro Gauntlets",
+      "rarity": 2,
+      "type": "Gauntlets",
+      "availability": "Inicial / Tienda",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 2★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "training-gauntlets",
+      "name": "Training Gauntlets",
+      "rarity": 1,
+      "type": "Gauntlets",
+      "availability": "Inicial",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "fodder"
+      ],
+      "passive": "Arma 1★ básica; ignorada por el recomendador de endgame."
+    }
+  ]
+}
