@@ -2,7 +2,7 @@
   "version": 1,
   "asOf": "2026-12-14",
   "gameVersion": "3.8",
-  "count": 121,
+  "count": 125,
   "weapons": [
     {
       "id": "emerald-of-genesis",
@@ -2241,6 +2241,79 @@
         "fodder"
       ],
       "passive": "Arma 1★ básica; ignorada por el recomendador de endgame."
+    },
+    {
+      "id": "fusion-accretion",
+      "name": "Fusion Accretion (Acreción de fusión)",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Gacha / Permanente",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": "ATK%",
+        "value": null
+      },
+      "tags": [
+        "atk-buff",
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Rectifier 4★ de transición (Acreción de fusión); en Verina suele rendir por debajo de Variation o Call of the Abyss si buscas Energy Regen."
+    },
+    {
+      "id": "radiant-dawn",
+      "name": "Radiant Dawn",
+      "rarity": 4,
+      "type": "Rectifier",
+      "availability": "Permanente / Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Rectifier 4★ confirmado en la wiki; sin cifras detalladas en catálogo."
+    },
+    {
+      "id": "celestial-spiral",
+      "name": "Celestial Spiral",
+      "rarity": 4,
+      "type": "Gauntlets",
+      "availability": "Permanente / Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Gauntlets 4★ confirmado en la wiki; sin cifras detalladas en catálogo."
+    },
+    {
+      "id": "endless-collapse",
+      "name": "Endless Collapse",
+      "rarity": 4,
+      "type": "Sword",
+      "availability": "Permanente / Evento",
+      "signatureFor": null,
+      "baseAtk90": null,
+      "substat": {
+        "stat": null,
+        "value": null
+      },
+      "tags": [
+        "dps",
+        "sub-dps"
+      ],
+      "passive": "Sword 4★ confirmado en la wiki; sin cifras detalladas en catálogo."
     }
   ]
 }
