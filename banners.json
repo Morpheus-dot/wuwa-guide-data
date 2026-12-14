@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "asOf": "2026-12-14",
+  "gameVersion": "3.8",
+  "banners": [
+    {
+      "id": "3.8-phase-2",
+      "gameVersion": "3.8",
+      "phase": 2,
+      "status": "active",
+      "startDate": null,
+      "endDate": "2026-12-21",
+      "featuredResonators": [
+        {
+          "id": "yangyang-xuanling",
+          "name": "Yangyang: Xuanling",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "second-dps",
+          "priorityNote": "Main DPS Havoc; cubre hueco de segundo DPS limitado si buscas alternativa a Encore o Rover (Havoc)."
+        },
+        {
+          "id": "suisui",
+          "name": "Suisui",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "second-sustain",
+          "priorityNote": "Support/Healer Glacio; opción alternativa de sustain si prefieres no esperar a Mornye."
+        },
+        {
+          "id": "hiyuki",
+          "name": "Hiyuki",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "second-dps",
+          "priorityNote": "Main DPS Glacio; rinde mejor acompañada de Lucilla y Suisui."
+        }
+      ],
+      "featuredWeapons": [
+        "yangyang-xuanling-signature",
+        "suisui-signature",
+        "frostburn"
+      ]
+    },
+    {
+      "id": "4.0-phase-1",
+      "gameVersion": "4.0",
+      "phase": 1,
+      "status": "upcoming",
+      "startDate": "2026-12-22",
+      "endDate": "2027-01-13",
+      "featuredResonators": [
+        {
+          "id": "anna",
+          "name": "Anna",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "second-dps",
+          "priorityNote": "Estreno Fusion (Rectifier) de la versión 4.0; sin datos en catálogo aún hasta su lanzamiento."
+        },
+        {
+          "id": "aemeath",
+          "name": "Aemeath",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "second-dps",
+          "priorityNote": "Main DPS Fusion de la serie 3.x; aprovecha a Mornye en equipo."
+        },
+        {
+          "id": "mornye",
+          "name": "Mornye",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "core-upgrade",
+          "priorityNote": "Prioridad 1 para tu cuenta: en S0 cierra el núcleo Lucy + Rebecca (con 260% Energy Regen usando Discord o Broadblade#41) y libera a Verina para el segundo equipo."
+        }
+      ],
+      "featuredWeapons": [
+        "everbright-polestar",
+        "starfield-calibrator"
+      ]
+    },
+    {
+      "id": "4.0-phase-2",
+      "gameVersion": "4.0",
+      "phase": 2,
+      "status": "upcoming",
+      "startDate": "2027-01-14",
+      "endDate": null,
+      "featuredResonators": [
+        {
+          "id": "lucielle",
+          "name": "Lucielle",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "second-dps",
+          "priorityNote": "Estreno Spectro (Pistols) de la versión 4.0; sin datos en catálogo aún hasta su lanzamiento."
+        },
+        {
+          "id": "qingxiao",
+          "name": "Qingxiao",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "second-dps",
+          "priorityNote": "Main DPS Aero; aprovecha a Rover (Aero) con Pacto de Sangre R5."
+        },
+        {
+          "id": "denia",
+          "name": "Denia",
+          "rarity": 5,
+          "type": "limited",
+          "gapTag": "core-upgrade",
+          "priorityNote": "Sub-DPS/Buffer Fusion de soporte para composiciones Fusion 3.x."
+        }
+      ],
+      "featuredWeapons": [
+        "glint-of-clouds",
+        "denia-signature"
+      ]
+    },
+    {
+      "id": "collab-edgerunners-final-rerun",
+      "gameVersion": "4.0",
+      "phase": null,
+      "status": "upcoming",
+      "startDate": null,
+      "endDate": null,
+      "featuredResonators": [
+        {
+          "id": "lucy",
+          "name": "Lucy",
+          "rarity": 5,
+          "type": "collab",
+          "gapTag": "core-upgrade",
+          "priorityNote": "Rerun final de colaboración; ya la tienes en S3 con Spectral Trigger R1."
+        },
+        {
+          "id": "rebecca",
+          "name": "Rebecca",
+          "rarity": 5,
+          "type": "collab",
+          "gapTag": "core-upgrade",
+          "priorityNote": "Rerun final de colaboración; ya la tienes en S2 con Skull Thrasher R1."
+        }
+      ],
+      "featuredWeapons": [
+        "spectral-trigger",
+        "skull-thrasher"
+      ]
+    }
+  ],
+  "standardWeaponPriorities": [
+    {
+      "rank": 1,
+      "id": "cosmic-ripples",
+      "reason": "Prioridad si fijas a Encore como segundo Main DPS de tu cuenta."
+    },
+    {
+      "rank": 2,
+      "id": "emerald-of-genesis",
+      "reason": "Espada comodín con 24.3% Crit Rate; supera a Pacto de Sangre R5 en Rover (Havoc), Rover (Spectro) y Sanhua."
+    },
+    {
+      "rank": 3,
+      "id": "lustrous-razor",
+      "reason": "Baja prioridad: no reemplaza a Discord ni a Broadblade#41 en Mornye por aportar solo 12.8% de Energy Regen."
+    }
+  ]
+}
