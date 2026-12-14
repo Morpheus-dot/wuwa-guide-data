@@ -1,0 +1,1187 @@
+{
+  "version": 1,
+  "asOf": "2026-12-14",
+  "gameVersion": "3.8",
+  "scoring": {
+    "ideal": 100,
+    "altFirst": 60,
+    "altSecond": 45,
+    "altOther": 30,
+    "missingMainDpsMultiplier": 0
+  },
+  "count": 27,
+  "teams": [
+    {
+      "id": "jiyan-heavy-aero",
+      "name": "Jiyan Heavy Attack",
+      "era": "1.0",
+      "element": "Aero",
+      "archetype": "Heavy Attack",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "jiyan"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "mortefi"
+          ],
+          "alternatives": [
+            "aalto",
+            "iuno"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "baizhi",
+            "jianxin"
+          ]
+        }
+      ],
+      "notes": "Mortefi aporta daño coordinado y amplificación de Heavy Attack para la ventana de Resonance Liberation de Jiyan.",
+      "replacementPenalty": "Sin Mortefi baja la amplificación directa de Heavy Attack; sin Shorekeeper se pierde bono crítico."
+    },
+    {
+      "id": "encore-basic-fusion",
+      "name": "Encore Hypercarry",
+      "era": "1.0",
+      "element": "Fusion",
+      "archetype": "Basic Attack",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "encore"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "sanhua"
+          ],
+          "alternatives": [
+            "changli",
+            "lupa"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "verina"
+          ],
+          "alternatives": [
+            "shorekeeper",
+            "baizhi",
+            "buling"
+          ]
+        }
+      ],
+      "notes": "Sanhua carga Concerto muy rápido y amplifica Basic Attack durante la ventana de Resonance Liberation de Encore.",
+      "replacementPenalty": "Cambiar a Sanhua por otro Sub-DPS alarga la rotación o reduce el bono a Basic Attack."
+    },
+    {
+      "id": "calcharo-liberation-electro",
+      "name": "Calcharo Liberation",
+      "era": "1.0",
+      "element": "Electro",
+      "archetype": "Resonance Liberation",
+      "modes": [
+        "ToA",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "calcharo"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "yinlin"
+          ],
+          "alternatives": [
+            "jianxin",
+            "sanhua"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "verina"
+          ],
+          "alternatives": [
+            "shorekeeper",
+            "baizhi",
+            "buling"
+          ]
+        }
+      ],
+      "notes": "Yinlin potencia Electro y Resonance Liberation con daño coordinado fuera de campo.",
+      "replacementPenalty": "Sin Yinlin se pierde el doble bono elemental y de Liberation."
+    },
+    {
+      "id": "lingyang-basic-glacio",
+      "name": "Lingyang Glacio",
+      "era": "1.0",
+      "element": "Glacio",
+      "archetype": "Basic Attack",
+      "modes": [
+        "ToA",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "lingyang"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "zhezhi"
+          ],
+          "alternatives": [
+            "sanhua"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "verina"
+          ],
+          "alternatives": [
+            "shorekeeper",
+            "baizhi"
+          ]
+        }
+      ],
+      "notes": "Zhezhi o Sanhua sostienen la ventana aérea de Lingyang con rotaciones cortas.",
+      "replacementPenalty": "Sanhua es la alternativa F2P más rápida si Zhezhi está ocupada en otro equipo."
+    },
+    {
+      "id": "rover-havoc-f2p",
+      "name": "Rover (Havoc) Quick-Swap",
+      "era": "1.0",
+      "element": "Havoc",
+      "archetype": "Basic Attack / Burst",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "rover-havoc"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "sanhua"
+          ],
+          "alternatives": [
+            "danjin",
+            "roccia"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "verina"
+          ],
+          "alternatives": [
+            "baizhi",
+            "buling",
+            "shorekeeper"
+          ]
+        }
+      ],
+      "notes": "Equipo F2P sólido para segundo piso de Tower of Adversity; Sanhua acelera Concerto y potencia Basic Attack.",
+      "replacementPenalty": "Con Danjin gana amplificación Havoc, pero exige jugar más cerca del riesgo."
+    },
+    {
+      "id": "chixia-fusion-f2p",
+      "name": "Chixia Fusion F2P",
+      "era": "1.0",
+      "element": "Fusion",
+      "archetype": "Resonance Skill / Liberation",
+      "modes": [
+        "ToA",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "chixia"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "changli"
+          ],
+          "alternatives": [
+            "lumi",
+            "taoqi"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "verina"
+          ],
+          "alternatives": [
+            "baizhi",
+            "buling"
+          ]
+        }
+      ],
+      "notes": "Alternativa económica de un solo objetivo apoyada en daño de Resonance Skill y Liberation.",
+      "replacementPenalty": "Sin Changli cae el techo de daño de equipo."
+    },
+    {
+      "id": "jinhsi-skill-spectro",
+      "name": "Jinhsi Coordinated Skill",
+      "era": "1.1",
+      "element": "Spectro",
+      "archetype": "Resonance Skill / Coordinated",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "jinhsi"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "zhezhi"
+          ],
+          "alternatives": [
+            "yinlin",
+            "cantarella",
+            "yuanwu"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "verina"
+          ],
+          "alternatives": [
+            "shorekeeper",
+            "baizhi"
+          ]
+        }
+      ],
+      "notes": "El daño coordinado de otro elemento carga rápidamente el medidor de Incandescence de Jinhsi.",
+      "replacementPenalty": "Yuanwu funciona con inversión mínima, pero aporta mucho menos daño personal que Zhezhi."
+    },
+    {
+      "id": "changli-quickswap-fusion",
+      "name": "Changli Dual-DPS Quick-Swap",
+      "era": "1.1",
+      "element": "Fusion",
+      "archetype": "Quick-Swap / Resonance Skill",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "changli"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "brant"
+          ],
+          "alternatives": [
+            "encore",
+            "chixia",
+            "lupa"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "baizhi"
+          ]
+        }
+      ],
+      "notes": "Rotación de intercambio rápido cancelando animaciones largas de Skill y Forte.",
+      "replacementPenalty": "Sin Brant se pierde sustain integrado en el propio dúo Fusion."
+    },
+    {
+      "id": "xiangli-yao-liberation-electro",
+      "name": "Xiangli Yao Hypercarry",
+      "era": "1.2",
+      "element": "Electro",
+      "archetype": "Resonance Liberation",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "xiangli-yao"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "yinlin"
+          ],
+          "alternatives": [
+            "changli",
+            "jianxin"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "baizhi",
+            "buling"
+          ]
+        }
+      ],
+      "notes": "Yinlin potencia directamente Electro y Resonance Liberation durante la ventana mejorada de Xiangli Yao.",
+      "replacementPenalty": "Con Changli pasa a estilo quick-swap con mayor exigencia mecánica."
+    },
+    {
+      "id": "camellya-basic-havoc",
+      "name": "Camellya Basic Havoc",
+      "era": "1.4",
+      "element": "Havoc",
+      "archetype": "Basic Attack",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "camellya"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "roccia"
+          ],
+          "alternatives": [
+            "sanhua",
+            "danjin"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "baizhi"
+          ]
+        }
+      ],
+      "notes": "Roccia agrupa oleadas y amplifica Havoc y Basic Attack; Sanhua cubre casi el mismo rol en rotación rápida.",
+      "replacementPenalty": "Sanhua pierde agrupación en Whimpering Wastes frente a Roccia, pero mantiene excelente ritmo."
+    },
+    {
+      "id": "carlotta-skill-glacio",
+      "name": "Carlotta Resonance Skill",
+      "era": "2.0",
+      "element": "Glacio",
+      "archetype": "Resonance Skill",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "carlotta"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "zhezhi"
+          ],
+          "alternatives": [
+            "lumi",
+            "taoqi",
+            "sanhua"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "baizhi"
+          ]
+        }
+      ],
+      "notes": "Zhezhi amplifica Glacio y Resonance Skill además de regenerar energía para la Liberation de Carlotta.",
+      "replacementPenalty": "Lumi o Taoqi cubren el bono a Skill, pero con rotación más lenta."
+    },
+    {
+      "id": "phoebe-frazzle-spectro",
+      "name": "Phoebe Spectro Frazzle",
+      "era": "2.1",
+      "element": "Spectro",
+      "archetype": "Spectro Frazzle",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "phoebe"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "rover-spectro"
+          ],
+          "alternatives": [
+            "ciaccona"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "baizhi"
+          ]
+        }
+      ],
+      "notes": "Rover (Spectro) mantiene cargas de Spectro Frazzle activas para habilitar el multiplicador de Phoebe.",
+      "replacementPenalty": "Sin aplicador constante de Spectro Frazzle cae drásticamente el daño de Phoebe."
+    },
+    {
+      "id": "zani-frazzle-spectro",
+      "name": "Zani Spectro Frazzle",
+      "era": "2.3",
+      "element": "Spectro",
+      "archetype": "Spectro Frazzle",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "zani"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "phoebe"
+          ],
+          "alternatives": [
+            "rover-spectro"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "chisa"
+          ]
+        }
+      ],
+      "notes": "Phoebe en modo soporte multiplica la generación y amplificación de Spectro Frazzle para Zani.",
+      "replacementPenalty": "Rover (Spectro) es el reemplazo gratuito funcional si no tienes a Phoebe."
+    },
+    {
+      "id": "cartethyia-aero",
+      "name": "Cartethyia Aero",
+      "era": "2.4",
+      "element": "Aero",
+      "archetype": "Aero / Status",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "cartethyia"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "ciaccona"
+          ],
+          "alternatives": [
+            "qiuyuan",
+            "aalto"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "rover-aero"
+          ],
+          "alternatives": [
+            "iuno",
+            "shorekeeper",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Rover (Aero) con Pacto de Sangre (Bloodpact's Pledge) cura y amplifica el daño Aero del equipo.",
+      "replacementPenalty": "Sin Ciaccona disminuye la consistencia de aplicación Aero fuera de campo."
+    },
+    {
+      "id": "mono-fusion-lupa",
+      "name": "Mono Fusion (Lupa + Brant)",
+      "era": "2.4",
+      "element": "Fusion",
+      "archetype": "Mono Fusion / Quick-Swap",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "changli"
+          ],
+          "alternatives": [
+            "galbrena",
+            "encore"
+          ]
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "lupa"
+          ],
+          "alternatives": [
+            "mortefi"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "brant"
+          ],
+          "alternatives": [
+            "mornye",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Lupa premia equipos completos de Fusion mientras Brant aporta curación, escudo y daño secundario.",
+      "replacementPenalty": "Sacar piezas Fusion reduce los bonos elementales de equipo de Lupa."
+    },
+    {
+      "id": "phrolova-havoc-echo",
+      "name": "Phrolova Havoc Echo",
+      "era": "2.5",
+      "element": "Havoc",
+      "archetype": "Echo Skill / Resonance Skill",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "phrolova"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "cantarella"
+          ],
+          "alternatives": [
+            "roccia",
+            "qiuyuan"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "chisa",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Cantarella combina curación, daño Havoc y activaciones que alimentan el kit de Phrolova.",
+      "replacementPenalty": "Sin Cantarella se pierde sinergia directa entre curación y daño Havoc."
+    },
+    {
+      "id": "augusta-electro",
+      "name": "Augusta Electro",
+      "era": "2.6",
+      "element": "Electro",
+      "archetype": "Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "augusta"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "iuno"
+          ],
+          "alternatives": [
+            "yinlin",
+            "mortefi"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "shorekeeper"
+          ],
+          "alternatives": [
+            "verina",
+            "buling"
+          ]
+        }
+      ],
+      "notes": "Iuno aporta daño secundario, curación y buffs que encajan en la rotación de Augusta.",
+      "replacementPenalty": "Sin Iuno conviene asegurar un healer puro en el tercer slot."
+    },
+    {
+      "id": "galbrena-fusion",
+      "name": "Galbrena Fusion",
+      "era": "2.7",
+      "element": "Fusion",
+      "archetype": "Fusion Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "galbrena"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "lupa"
+          ],
+          "alternatives": [
+            "qiuyuan",
+            "mortefi"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "brant"
+          ],
+          "alternatives": [
+            "mornye",
+            "shorekeeper",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Núcleo ofensivo Fusion apoyado en buffs de Lupa y sustain de Brant o Mornye.",
+      "replacementPenalty": "Con Mortefi pasa a una versión más económica de un solo objetivo."
+    },
+    {
+      "id": "aemeath-fusion-tune",
+      "name": "Aemeath Fusion Tune",
+      "era": "3.1",
+      "element": "Fusion",
+      "archetype": "Tune Break / Fusion",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "aemeath"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "lynae"
+          ],
+          "alternatives": [
+            "lupa",
+            "denia"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "mornye"
+          ],
+          "alternatives": [
+            "chisa",
+            "shorekeeper",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Mornye (260% Energy Regen) maximiza los buffs de equipo junto a la sinergia de la serie 3.x.",
+      "replacementPenalty": "Si Mornye está fijada con Lucy y Rebecca, Verina o Shorekeeper cubren el slot."
+    },
+    {
+      "id": "luuk-herssen-spectro",
+      "name": "Luuk Herssen Spectro",
+      "era": "3.1",
+      "element": "Spectro",
+      "archetype": "Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "luuk-herssen"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "lynae"
+          ],
+          "alternatives": [
+            "sanhua"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "mornye"
+          ],
+          "alternatives": [
+            "shorekeeper",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Lynae potencia la rotación Spectro mientras Mornye aporta buffs con alto Energy Regen.",
+      "replacementPenalty": "Sin Lynae, Sanhua ofrece una transición rápida de Concerto."
+    },
+    {
+      "id": "sigrika-aero",
+      "name": "Sigrika Aero",
+      "era": "3.2",
+      "element": "Aero",
+      "archetype": "Aero Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "sigrika"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "qiuyuan"
+          ],
+          "alternatives": [
+            "iuno",
+            "ciaccona"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "rover-aero"
+          ],
+          "alternatives": [
+            "mornye",
+            "shorekeeper",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Aprovecha buffers Aero y el soporte de Rover (Aero) con Pacto de Sangre.",
+      "replacementPenalty": "Sin Qiuyuan, Iuno cubre daño secundario y apoyo de supervivencia."
+    },
+    {
+      "id": "hiyuki-glacio",
+      "name": "Hiyuki Glacio",
+      "era": "3.3",
+      "element": "Glacio",
+      "archetype": "Glacio Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "hiyuki"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "lucilla"
+          ],
+          "alternatives": [
+            "zhezhi",
+            "sanhua"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "suisui"
+          ],
+          "alternatives": [
+            "shorekeeper",
+            "verina",
+            "baizhi"
+          ]
+        }
+      ],
+      "notes": "Núcleo Glacio de la serie 3.x con Lucilla como Sub-DPS y Suisui como sustain.",
+      "replacementPenalty": "Sanhua y Verina son el reemplazo directo si faltan piezas limitadas Glacio."
+    },
+    {
+      "id": "lucy-heavy-hack",
+      "name": "Lucy + Rebecca (Edgerunners Core)",
+      "era": "3.4",
+      "element": "Spectro",
+      "archetype": "Heavy Attack / Hack",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "lucy"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "rebecca"
+          ],
+          "alternatives": [
+            "mortefi"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "mornye"
+          ],
+          "alternatives": [
+            "verina",
+            "baizhi",
+            "buling"
+          ]
+        }
+      ],
+      "notes": "Rebecca amplifica Heavy Attack y Hack para Lucy; sumar a Mornye (260% Energy Regen) cierra el núcleo y libera a Verina para el segundo equipo.",
+      "replacementPenalty": "Sin Mornye, Verina ocupa el tercer slot y obliga a usar a Baizhi o Buling en el segundo equipo."
+    },
+    {
+      "id": "yangyang-xuanling-havoc",
+      "name": "Yangyang: Xuanling Havoc",
+      "era": "3.5",
+      "element": "Havoc",
+      "archetype": "Havoc Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "yangyang-xuanling"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "cantarella"
+          ],
+          "alternatives": [
+            "roccia",
+            "danjin"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "suisui"
+          ],
+          "alternatives": [
+            "chisa",
+            "shorekeeper",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "DPS Havoc principal de la etapa 3.5–3.8 acompañada de Sub-DPS Havoc y sustain de equipo.",
+      "replacementPenalty": "Danjin sirve como alternativa accesible si no hay Sub-DPS Havoc limitado."
+    },
+    {
+      "id": "qingxiao-aero",
+      "name": "Qingxiao Aero",
+      "era": "3.6",
+      "element": "Aero",
+      "archetype": "Aero Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "qingxiao"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "qiuyuan"
+          ],
+          "alternatives": [
+            "ciaccona",
+            "aalto"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "rover-aero"
+          ],
+          "alternatives": [
+            "suisui",
+            "shorekeeper",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Combina buffers Aero con Rover (Aero) equipado con Pacto de Sangre.",
+      "replacementPenalty": "Aalto es la opción económica si faltan Sub-DPS Aero de 5★."
+    },
+    {
+      "id": "jingran-fusion",
+      "name": "Jingran Fusion",
+      "era": "3.6",
+      "element": "Fusion",
+      "archetype": "Fusion Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "jingran"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "denia"
+          ],
+          "alternatives": [
+            "lupa",
+            "mortefi"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "mornye"
+          ],
+          "alternatives": [
+            "brant",
+            "verina"
+          ]
+        }
+      ],
+      "notes": "Denia y Mornye sostienen la rotación Fusion con buffs de equipo.",
+      "replacementPenalty": "Mortefi y Verina permiten armar una versión funcional de transición."
+    },
+    {
+      "id": "hsin-electro-mengzhou",
+      "name": "Hsin Electro",
+      "era": "3.7",
+      "element": "Electro",
+      "archetype": "Electro Hypercarry",
+      "modes": [
+        "ToA",
+        "WhiWa",
+        "Matrix"
+      ],
+      "slots": [
+        {
+          "role": "Main DPS",
+          "ideal": [
+            "hsin"
+          ],
+          "alternatives": []
+        },
+        {
+          "role": "Sub-DPS",
+          "ideal": [
+            "suoming"
+          ],
+          "alternatives": [
+            "yinlin",
+            "rover-electro"
+          ]
+        },
+        {
+          "role": "Support",
+          "ideal": [
+            "suisui"
+          ],
+          "alternatives": [
+            "shorekeeper",
+            "verina",
+            "buling"
+          ]
+        }
+      ],
+      "notes": "Dúo Electro de Mengzhou (Hsin + Suoming) cerrado con sustain universal.",
+      "replacementPenalty": "Rover (Electro) o Yinlin reemplazan a Suoming si no está en la cuenta."
+    }
+  ]
+}
