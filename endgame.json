@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "asOf": "2026-12-14",
+  "gameVersion": "3.8",
+  "cycleNote": "Actualiza este archivo en GitHub en cada reinicio de ciclo (buffs de piso, resistencias y costos de vigor) y pulsa Recargar catálogos desde GitHub.",
+  "modes": [
+    {
+      "id": "ToA",
+      "name": "Tower of Adversity",
+      "shortName": "ToA",
+      "resourceRule": {
+        "label": "Vigor",
+        "perCharacter": 10,
+        "shareRoverAcrossVariants": true,
+        "shareWeapons": false,
+        "note": "Cada Resonador (y todas las variantes de Rover compartiendo el mismo pool) dispone de 10 puntos de Vigor por ciclo. Los pisos bajos se cubren con opciones 4★ o de transición para reservar los núcleos T0/T0.5 y los soportes 5★ en los pisos finales."
+      },
+      "floors": [
+        {
+          "id": "toa-resonant-low",
+          "zone": "Resonant / Echoing Tower",
+          "name": "Pisos 1–2 (Ahorro de vigor)",
+          "vigorCost": 2,
+          "recommendedTier": "T2",
+          "favoredElements": [
+            "Havoc",
+            "Fusion",
+            "Aero"
+          ],
+          "favoredArchetypes": [
+            "Basic Attack",
+            "Quick-Swap"
+          ],
+          "suggestedTeamIds": [
+            "rover-havoc-f2p",
+            "encore-basic-fusion",
+            "chixia-fusion-f2p"
+          ],
+          "strategy": "Usa tu segundo equipo económico o dúos parciales para no gastar vigor de Lucy, Rebecca ni Verina en pisos iniciales.",
+          "buffSummary": "Sin datos de bendición de ciclo cargados; edita este campo al cambiar la rotación."
+        },
+        {
+          "id": "toa-resonant-high",
+          "zone": "Resonant / Echoing Tower",
+          "name": "Pisos 3–4 (Cierre de torre lateral)",
+          "vigorCost": 4,
+          "recommendedTier": "T1",
+          "favoredElements": [
+            "Fusion",
+            "Havoc",
+            "Spectro"
+          ],
+          "favoredArchetypes": [
+            "Basic Attack",
+            "Resonance Skill"
+          ],
+          "suggestedTeamIds": [
+            "encore-basic-fusion",
+            "rover-havoc-f2p",
+            "jinhsi-skill-spectro"
+          ],
+          "strategy": "Asigna aquí tu segundo equipo completo (por ejemplo Encore + Sanhua + Baizhi/Buling) para dejar intacto el vigor del núcleo principal para Hazard Tower.",
+          "buffSummary": "Sin datos de bendición de ciclo cargados; edita este campo al cambiar la rotación."
+        },
+        {
+          "id": "toa-hazard-1",
+          "zone": "Hazard Tower",
+          "name": "Piso 1 (Jefe central I)",
+          "vigorCost": 5,
+          "recommendedTier": "T0.5",
+          "favoredElements": [
+            "Spectro",
+            "Electro",
+            "Aero"
+          ],
+          "favoredArchetypes": [
+            "Heavy Attack / Hack",
+            "Resonance Skill"
+          ],
+          "suggestedTeamIds": [
+            "lucy-heavy-hack",
+            "carlotta-skill-glacio",
+            "cartethyia-aero"
+          ],
+          "strategy": "Consume 5 de los 10 puntos de Vigor de tu equipo principal; permite reutilizar exactamente el mismo trío en el Piso 2 de Hazard Tower sin gastar vigor en pisos laterales.",
+          "buffSummary": "Sin datos de bendición de ciclo cargados; edita este campo al cambiar la rotación."
+        },
+        {
+          "id": "toa-hazard-2",
+          "zone": "Hazard Tower",
+          "name": "Piso 2 (Jefe central II)",
+          "vigorCost": 5,
+          "recommendedTier": "T0",
+          "favoredElements": [
+            "Spectro",
+            "Fusion",
+            "Havoc"
+          ],
+          "favoredArchetypes": [
+            "Heavy Attack / Hack",
+            "Tune Break / Fusion"
+          ],
+          "suggestedTeamIds": [
+            "lucy-heavy-hack",
+            "aemeath-fusion-tune",
+            "yangyang-xuanling-havoc"
+          ],
+          "strategy": "Agota los últimos 5 puntos de Vigor de Lucy + Rebecca + Verina (o Mornye al sumarla). Asegúrate de no haber gastado ni 1 punto de vigor de ese trío en torres laterales.",
+          "buffSummary": "Sin datos de bendición de ciclo cargados; edita este campo al cambiar la rotación."
+        }
+      ]
+    },
+    {
+      "id": "WhiWa",
+      "name": "Whimpering Wastes",
+      "shortName": "WhiWa",
+      "resourceRule": {
+        "label": "Bloqueo por mitad",
+        "perCharacter": null,
+        "shareRoverAcrossVariants": true,
+        "shareWeapons": false,
+        "note": "Exige dos equipos distintos en paralelo (Mitad 1 y Mitad 2) sin repetir Resonadores ni variantes de Rover. Prioriza daño sostenido en área, rotación rápida de Concerto y agrupación."
+      },
+      "floors": [
+        {
+          "id": "whiwa-half-1",
+          "zone": "Respawning Waters",
+          "name": "Mitad 1 (Oleadas continuas)",
+          "vigorCost": null,
+          "recommendedTier": "T0",
+          "favoredElements": [
+            "Spectro",
+            "Havoc",
+            "Aero"
+          ],
+          "favoredArchetypes": [
+            "Heavy Attack / Hack",
+            "Basic Attack"
+          ],
+          "suggestedTeamIds": [
+            "lucy-heavy-hack",
+            "camellya-basic-havoc",
+            "cartethyia-aero"
+          ],
+          "strategy": "Lleva tu equipo T0 con mejor limpieza de oleadas (Lucy + Rebecca + Verina/Mornye) y encadena Outro Skills apenas aparezca cada nueva tanda.",
+          "buffSummary": "Sin datos de token/bendición de ciclo cargados; edita este campo al cambiar la rotación."
+        },
+        {
+          "id": "whiwa-half-2",
+          "zone": "Respawning Waters",
+          "name": "Mitad 2 (Segundo equipo simultáneo)",
+          "vigorCost": null,
+          "recommendedTier": "T1.5",
+          "favoredElements": [
+            "Fusion",
+            "Havoc",
+            "Glacio"
+          ],
+          "favoredArchetypes": [
+            "Basic Attack",
+            "Quick-Swap"
+          ],
+          "suggestedTeamIds": [
+            "encore-basic-fusion",
+            "rover-havoc-f2p",
+            "hiyuki-glacio"
+          ],
+          "strategy": "Usa tu segundo equipo independiente (Sanhua acelera Concerto para limpiar oleadas sin tiempos muertos) evitando repetir a Verina o a Rover si ya están en la Mitad 1.",
+          "buffSummary": "Sin datos de token/bendición de ciclo cargados; edita este campo al cambiar la rotación."
+        }
+      ]
+    },
+    {
+      "id": "Matrix",
+      "name": "Endstate Matrix",
+      "shortName": "Matrix",
+      "resourceRule": {
+        "label": "Vigor / Despliegue múltiple",
+        "perCharacter": null,
+        "shareRoverAcrossVariants": true,
+        "shareWeapons": false,
+        "note": "Reserva tus equipos T0/T0.5 para las etapas de mayor dificultad y cubre las fases iniciales con equipos T1.5–T2 para no quedarte sin soportes ni DPS principales al final."
+      },
+      "floors": [
+        {
+          "id": "matrix-stage-early",
+          "zone": "Fases iniciales",
+          "name": "Etapas de apertura",
+          "vigorCost": null,
+          "recommendedTier": "T2",
+          "favoredElements": [
+            "Havoc",
+            "Fusion",
+            "Electro"
+          ],
+          "favoredArchetypes": [
+            "Basic Attack",
+            "Quick-Swap"
+          ],
+          "suggestedTeamIds": [
+            "rover-havoc-f2p",
+            "encore-basic-fusion",
+            "calcharo-liberation-electro"
+          ],
+          "strategy": "Despliega primero composiciones económicas con Baizhi o Buling como sustain para preservar intactos a Verina y al núcleo Lucy + Rebecca.",
+          "buffSummary": "Sin datos de modificadores de ciclo cargados; edita este campo al cambiar la rotación."
+        },
+        {
+          "id": "matrix-stage-final",
+          "zone": "Fases finales",
+          "name": "Etapas de cierre",
+          "vigorCost": null,
+          "recommendedTier": "T0",
+          "favoredElements": [
+            "Spectro",
+            "Fusion",
+            "Havoc"
+          ],
+          "favoredArchetypes": [
+            "Heavy Attack / Hack",
+            "Tune Break / Fusion"
+          ],
+          "suggestedTeamIds": [
+            "lucy-heavy-hack",
+            "aemeath-fusion-tune",
+            "hsin-electro-mengzhou"
+          ],
+          "strategy": "Entra con tu mejor trío disponible según metaScore (Lucy + Rebecca + Verina, o Mornye al incorporarla) aprovechando la afinidad elemental del ciclo.",
+          "buffSummary": "Sin datos de modificadores de ciclo cargados; edita este campo al cambiar la rotación."
+        }
+      ]
+    }
+  ]
+}
