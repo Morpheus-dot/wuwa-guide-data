@@ -1,0 +1,914 @@
+{
+  "version": 1,
+  "asOf": "2026-12-14",
+  "gameVersion": "3.8",
+  "count": 61,
+  "resonators": [
+    {
+      "id": "aalto",
+      "name": "Aalto",
+      "rarity": 4,
+      "element": "Aero",
+      "weapon": "Pistols",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "The Black Shores"
+    },
+    {
+      "id": "yangyang",
+      "name": "Yangyang",
+      "rarity": 4,
+      "element": "Aero",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Battery"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "jianxin",
+      "name": "Jianxin",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Gauntlets",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Shielder",
+        "Healer"
+      ],
+      "version": "1.0",
+      "availability": "Estándar",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "jiyan",
+      "name": "Jiyan",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Broadblade",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "1.0",
+      "availability": "Limitado",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "rover-aero",
+      "name": "Rover (Aero)",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Sword",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer",
+        "Sub-DPS"
+      ],
+      "version": "2.2",
+      "availability": "Protagonista",
+      "faction": "Black Shores"
+    },
+    {
+      "id": "ciaccona",
+      "name": "Ciaccona",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Pistols",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "2.3",
+      "availability": "Limitado",
+      "faction": "Ragunna, Rinascita"
+    },
+    {
+      "id": "cartethyia",
+      "name": "Cartethyia",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Sword",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "2.4",
+      "availability": "Limitado",
+      "faction": "Ragunna, Rinascita"
+    },
+    {
+      "id": "iuno",
+      "name": "Iuno",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Gauntlets",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Healer",
+        "Buffer"
+      ],
+      "version": "2.6",
+      "availability": "Limitado",
+      "faction": "Septimont, Rinascita"
+    },
+    {
+      "id": "qiuyuan",
+      "name": "Qiuyuan",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "2.7",
+      "availability": "Limitado",
+      "faction": "Mingting, Huanglong"
+    },
+    {
+      "id": "sigrika",
+      "name": "Sigrika",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Gauntlets",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.2",
+      "availability": "Limitado",
+      "faction": "Roya Tribe / Startorch Academy"
+    },
+    {
+      "id": "qingxiao",
+      "name": "Qingxiao",
+      "rarity": 5,
+      "element": "Aero",
+      "weapon": "Sword",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.6",
+      "availability": "Limitado",
+      "faction": "Ministry of War"
+    },
+    {
+      "id": "lumi",
+      "name": "Lumi",
+      "rarity": 4,
+      "element": "Electro",
+      "weapon": "Broadblade",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "1.4",
+      "availability": "Permanente",
+      "faction": "Lollo Logistics"
+    },
+    {
+      "id": "yuanwu",
+      "name": "Yuanwu",
+      "rarity": 4,
+      "element": "Electro",
+      "weapon": "Gauntlets",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "buling",
+      "name": "Buling",
+      "rarity": 4,
+      "element": "Electro",
+      "weapon": "Rectifier",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer"
+      ],
+      "version": "2.8",
+      "availability": "Permanente",
+      "faction": "The Black Shores"
+    },
+    {
+      "id": "calcharo",
+      "name": "Calcharo",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Broadblade",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "1.0",
+      "availability": "Estándar",
+      "faction": "Ghost Hounds"
+    },
+    {
+      "id": "yinlin",
+      "name": "Yinlin",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Rectifier",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "1.0",
+      "availability": "Limitado",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "xiangli-yao",
+      "name": "Xiangli Yao",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Gauntlets",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "1.2",
+      "availability": "Limitado",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "augusta",
+      "name": "Augusta",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Broadblade",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "2.6",
+      "availability": "Limitado",
+      "faction": "Septimont, Rinascita"
+    },
+    {
+      "id": "rebecca",
+      "name": "Rebecca",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Pistols",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "3.4",
+      "availability": "Colaboración",
+      "faction": "Cyberpunk: Edgerunners"
+    },
+    {
+      "id": "rover-electro",
+      "name": "Rover (Electro)",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS"
+      ],
+      "version": "3.5",
+      "availability": "Protagonista",
+      "faction": "Black Shores"
+    },
+    {
+      "id": "hsin",
+      "name": "Hsin",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Rectifier",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.7",
+      "availability": "Limitado",
+      "faction": "Sentinels / Mengzhou"
+    },
+    {
+      "id": "suoming",
+      "name": "Suoming",
+      "rarity": 5,
+      "element": "Electro",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "3.7",
+      "availability": "Limitado",
+      "faction": "Mengzhou / Huating"
+    },
+    {
+      "id": "chixia",
+      "name": "Chixia",
+      "rarity": 4,
+      "element": "Fusion",
+      "weapon": "Pistols",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS",
+        "Sub-DPS"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "mortefi",
+      "name": "Mortefi",
+      "rarity": 4,
+      "element": "Fusion",
+      "weapon": "Pistols",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "encore",
+      "name": "Encore",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Rectifier",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "1.0",
+      "availability": "Estándar",
+      "faction": "The Black Shores"
+    },
+    {
+      "id": "changli",
+      "name": "Changli",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Main DPS",
+        "Buffer"
+      ],
+      "version": "1.1",
+      "availability": "Limitado",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "brant",
+      "name": "Brant",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Sword",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer",
+        "Shielder",
+        "Sub-DPS"
+      ],
+      "version": "2.1",
+      "availability": "Limitado",
+      "faction": "Ragunna, Rinascita"
+    },
+    {
+      "id": "lupa",
+      "name": "Lupa",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Broadblade",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "2.4",
+      "availability": "Limitado",
+      "faction": "Septimont, Rinascita"
+    },
+    {
+      "id": "galbrena",
+      "name": "Galbrena",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Pistols",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "2.7",
+      "availability": "Limitado",
+      "faction": "The Black Shores"
+    },
+    {
+      "id": "mornye",
+      "name": "Mornye",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Broadblade",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Buffer"
+      ],
+      "version": "3.0",
+      "availability": "Limitado",
+      "faction": "Spacetrek Collective"
+    },
+    {
+      "id": "aemeath",
+      "name": "Aemeath",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Sword",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.1",
+      "availability": "Limitado",
+      "faction": "Startorch Academy"
+    },
+    {
+      "id": "denia",
+      "name": "Denia",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Rectifier",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "3.3",
+      "availability": "Limitado",
+      "faction": "Fractsidus / Startorch Academy"
+    },
+    {
+      "id": "jingran",
+      "name": "Jingran",
+      "rarity": 5,
+      "element": "Fusion",
+      "weapon": "Broadblade",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.6",
+      "availability": "Limitado",
+      "faction": "Nethermancer"
+    },
+    {
+      "id": "baizhi",
+      "name": "Baizhi",
+      "rarity": 4,
+      "element": "Glacio",
+      "weapon": "Rectifier",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer",
+        "Buffer"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "sanhua",
+      "name": "Sanhua",
+      "rarity": 4,
+      "element": "Glacio",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "youhu",
+      "name": "Youhu",
+      "rarity": 4,
+      "element": "Glacio",
+      "weapon": "Gauntlets",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer",
+        "Buffer"
+      ],
+      "version": "1.3",
+      "availability": "Permanente",
+      "faction": "Chongzhou, Huanglong"
+    },
+    {
+      "id": "lingyang",
+      "name": "Lingyang",
+      "rarity": 5,
+      "element": "Glacio",
+      "weapon": "Gauntlets",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "1.0",
+      "availability": "Estándar",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "zhezhi",
+      "name": "Zhezhi",
+      "rarity": 5,
+      "element": "Glacio",
+      "weapon": "Rectifier",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "1.2",
+      "availability": "Limitado",
+      "faction": "Huanglong"
+    },
+    {
+      "id": "carlotta",
+      "name": "Carlotta",
+      "rarity": 5,
+      "element": "Glacio",
+      "weapon": "Pistols",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "2.0",
+      "availability": "Limitado",
+      "faction": "Ragunna, Rinascita"
+    },
+    {
+      "id": "hiyuki",
+      "name": "Hiyuki",
+      "rarity": 5,
+      "element": "Glacio",
+      "weapon": "Sword",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.3",
+      "availability": "Limitado",
+      "faction": "Miko of Flaming Sakura"
+    },
+    {
+      "id": "lucilla",
+      "name": "Lucilla",
+      "rarity": 5,
+      "element": "Glacio",
+      "weapon": "Rectifier",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "3.4",
+      "availability": "Limitado",
+      "faction": "Startorch Academy"
+    },
+    {
+      "id": "suisui",
+      "name": "Suisui",
+      "rarity": 5,
+      "element": "Glacio",
+      "weapon": "Rectifier",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer",
+        "Buffer"
+      ],
+      "version": "3.5",
+      "availability": "Limitado",
+      "faction": "Zhaoming Commerce Guild"
+    },
+    {
+      "id": "danjin",
+      "name": "Danjin",
+      "rarity": 4,
+      "element": "Havoc",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Main DPS"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "taoqi",
+      "name": "Taoqi",
+      "rarity": 4,
+      "element": "Havoc",
+      "weapon": "Broadblade",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Shielder",
+        "Buffer"
+      ],
+      "version": "1.0",
+      "availability": "Permanente",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "rover-havoc",
+      "name": "Rover (Havoc)",
+      "rarity": 5,
+      "element": "Havoc",
+      "weapon": "Sword",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS",
+        "Sub-DPS"
+      ],
+      "version": "1.0",
+      "availability": "Protagonista",
+      "faction": "Black Shores"
+    },
+    {
+      "id": "camellya",
+      "name": "Camellya",
+      "rarity": 5,
+      "element": "Havoc",
+      "weapon": "Sword",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "1.4",
+      "availability": "Limitado",
+      "faction": "The Black Shores"
+    },
+    {
+      "id": "roccia",
+      "name": "Roccia",
+      "rarity": 5,
+      "element": "Havoc",
+      "weapon": "Gauntlets",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "2.0",
+      "availability": "Limitado",
+      "faction": "Troupe of Fools"
+    },
+    {
+      "id": "cantarella",
+      "name": "Cantarella",
+      "rarity": 5,
+      "element": "Havoc",
+      "weapon": "Rectifier",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Healer",
+        "Buffer"
+      ],
+      "version": "2.2",
+      "availability": "Limitado",
+      "faction": "Fisalia Family"
+    },
+    {
+      "id": "phrolova",
+      "name": "Phrolova",
+      "rarity": 5,
+      "element": "Havoc",
+      "weapon": "Rectifier",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS",
+        "Sub-DPS"
+      ],
+      "version": "2.5",
+      "availability": "Limitado",
+      "faction": "Fractsidus"
+    },
+    {
+      "id": "chisa",
+      "name": "Chisa",
+      "rarity": 5,
+      "element": "Havoc",
+      "weapon": "Broadblade",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Debuffer",
+        "Healer"
+      ],
+      "version": "2.8",
+      "availability": "Limitado",
+      "faction": "Startorch Academy"
+    },
+    {
+      "id": "yangyang-xuanling",
+      "name": "Yangyang: Xuanling",
+      "rarity": 5,
+      "element": "Havoc",
+      "weapon": "Sword",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.5",
+      "availability": "Limitado",
+      "faction": "Ministry of War"
+    },
+    {
+      "id": "verina",
+      "name": "Verina",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Rectifier",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer",
+        "Buffer"
+      ],
+      "version": "1.0",
+      "availability": "Estándar",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "rover-spectro",
+      "name": "Rover (Spectro)",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Sword",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Debuffer"
+      ],
+      "version": "1.0",
+      "availability": "Protagonista",
+      "faction": "Black Shores"
+    },
+    {
+      "id": "jinhsi",
+      "name": "Jinhsi",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Broadblade",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "1.1",
+      "availability": "Limitado",
+      "faction": "Jinzhou, Huanglong"
+    },
+    {
+      "id": "shorekeeper",
+      "name": "The Shorekeeper",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Rectifier",
+      "role": "Support",
+      "roles": [
+        "Support",
+        "Healer",
+        "Buffer"
+      ],
+      "version": "1.3",
+      "availability": "Limitado",
+      "faction": "The Black Shores"
+    },
+    {
+      "id": "phoebe",
+      "name": "Phoebe",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Rectifier",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS",
+        "Sub-DPS"
+      ],
+      "version": "2.1",
+      "availability": "Limitado",
+      "faction": "Ragunna, Rinascita"
+    },
+    {
+      "id": "zani",
+      "name": "Zani",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Gauntlets",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "2.3",
+      "availability": "Limitado",
+      "faction": "Rinascita"
+    },
+    {
+      "id": "lynae",
+      "name": "Lynae",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Pistols",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "3.0",
+      "availability": "Limitado",
+      "faction": "Startorch Academy"
+    },
+    {
+      "id": "luuk-herssen",
+      "name": "Luuk Herssen",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Gauntlets",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.1",
+      "availability": "Limitado",
+      "faction": "Startorch Academy"
+    },
+    {
+      "id": "lucy",
+      "name": "Lucy",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Pistols",
+      "role": "Main DPS",
+      "roles": [
+        "Main DPS"
+      ],
+      "version": "3.4",
+      "availability": "Colaboración",
+      "faction": "Cyberpunk: Edgerunners"
+    },
+    {
+      "id": "lily",
+      "name": "Lily",
+      "rarity": 5,
+      "element": "Spectro",
+      "weapon": "Pistols",
+      "role": "Sub-DPS",
+      "roles": [
+        "Sub-DPS",
+        "Buffer"
+      ],
+      "version": "3.8",
+      "availability": "Limitado",
+      "faction": "Somnoire / Train of Souls"
+    }
+  ]
+}
